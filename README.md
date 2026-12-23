@@ -2,9 +2,9 @@
 
 Aplicación móvil Android desarrollada en **Kotlin** e integrada con un dispositivo **Arduino**, diseñada para asistir a padres sordos e hipoacúsicos en el cuidado de sus hijos sin necesidad de estar en la misma habitación.
 
-[https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white]
-[https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white]
-[https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white]
+https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white
+https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white
+https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white
 
 ## 🎯 Problema y solución
 
